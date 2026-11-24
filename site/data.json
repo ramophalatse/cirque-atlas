@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23T16:11:30.337Z",
+  "checkedAt": "2026-11-24T16:00:46.188Z",
   "catalogueCount": 18,
   "sources": [
     "https://www.cirquedusoleil.com/shows",
@@ -166,7 +166,7 @@
         },
         {
           "title": "VIP Experience",
-          "description": "Exceptional Show. Exceptional Outing. Enhance your FINDING UTOPIA experience with exclusive access, premium hospitality and unforgettable moments. The VIP Experience begins 60 minutes before the performance and continues throughout the 25-minute intermission.",
+          "description": "Exceptional Show. Exceptional Outing. Enhance your ALEGRIA experience with exclusive access, premium hospitality and unforgettable moments. The VIP Experience begins 60 minutes before the performance and continues throughout the 25-minute intermission.",
           "category": "VIP & Experiences",
           "price": "",
           "text": "",
@@ -1880,7 +1880,7 @@
           "conditions": [
             "Maximum 9 tickets"
           ],
-          "url": "https://tickets.cirquedusoleil.com/kurios/madrid?fac=CDS&locale=en&skin=kurios_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/c42a80f3-b351-484b-8eee-2bf3ca3a4cf0/shop/select?locale=en&skin=kurios_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -2401,7 +2401,7 @@
           "conditions": [
             "Maximum 9 tickets"
           ],
-          "url": "https://tickets.cirquedusoleil.com/luzia/vancouver?fac=CDS&locale=en&skin=kurios_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/43db729a-8c0b-452f-990c-5a38f4e42c17/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -2808,6 +2808,20 @@
           "upgrade": false
         },
         {
+          "title": "Backstage Tour",
+          "description": "Discover what goes on behind the curtain. The Backstage Tour takes you inside the world that brings Alegria to life. Begins 60 minutes before the performance and continues for 30 minutes after the show. Available with any regular ticket.",
+          "category": "VIP & Experiences",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/42505294-e083-4f13-abe8-3d48d3d30302/shop/select?locale=en&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": false,
+          "groupOnly": false,
+          "upgrade": true
+        },
+        {
           "title": "PLUS",
           "description": "Elevate your experience with PLUS.",
           "category": "VIP & Experiences",
@@ -2924,6 +2938,20 @@
           "upgrade": false
         },
         {
+          "title": "PLUS",
+          "description": "Elevate your experience with PLUS.",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "dateNote": "",
+          "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
           "title": "VIP Experience",
           "description": "Exceptional Show. Exceptional Outing.",
           "category": "VIP & Experiences",
@@ -2950,6 +2978,20 @@
           "promotion": false,
           "groupOnly": false,
           "upgrade": false
+        },
+        {
+          "title": "Backstage Tour",
+          "description": "Discover what goes on behind the curtain. The Backstage Tour takes you inside the world that brings Alegria to life. Begins 60 minutes before the performance and continues for 30 minutes after the show. Available with any regular ticket.",
+          "category": "VIP & Experiences",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "dateNote": "",
+          "promotion": false,
+          "groupOnly": false,
+          "upgrade": true
         },
         {
           "title": "PLUS",
@@ -5402,8 +5444,8 @@
       "start": "2026-11-24",
       "end": "2026-12-06",
       "dates": "Nov 24 - Dec 6, 2026",
-      "status": "On Sale",
-      "isPlaying": false,
+      "status": "Now Performing",
+      "isPlaying": true,
       "comingSoon": false,
       "currency": "USD",
       "startingPrice": null,
