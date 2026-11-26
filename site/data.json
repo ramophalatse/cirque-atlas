@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-24T16:00:46.188Z",
-  "catalogueCount": 18,
+  "checkedAt": "2026-11-26T15:29:09.062Z",
+  "catalogueCount": 19,
   "sources": [
     "https://www.cirquedusoleil.com/shows",
     "https://www.cirquedusoleil.com/campaign/black-friday"
@@ -588,6 +588,20 @@
           "upgrade": false
         },
         {
+          "title": "Black Friday Offer",
+          "description": "Enjoy select seats for 79$ for 79 hours!",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/7a869d70-cea9-4505-bc78-ebcbd48d0259/shop/select?locale=en&skin=echo_v2",
+          "dateNote": "",
+          "promotion": true,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
           "title": "VIP Experience",
           "description": "Exceptional Show. Exceptional Outing.",
           "category": "VIP & Experiences",
@@ -682,6 +696,20 @@
             "Minimum 10 tickets"
           ],
           "url": "https://www.cirquedusoleil.com/usa/miami/echo/group",
+          "dateNote": "",
+          "promotion": true,
+          "groupOnly": true,
+          "upgrade": false
+        },
+        {
+          "title": "BLACK FRIDAY GROUP OFFER",
+          "description": "Book NOW and SAVE fees",
+          "category": "Groups",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/8c44e286-f328-40ab-822a-1ea7464ba412/shop/select?locale=en&skin=echo_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": true,
@@ -1458,6 +1486,20 @@
           "url": "https://tickets.cirquedusoleil.com/mex/go/09d57069-3137-4644-a4ed-f542e8063602?fac=MEX&locale=en-US&skin=joya_v2",
           "dateNote": "",
           "promotion": true,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "CELEBRATE THE ARRIVAL OF 2027 WITH JOYÀ",
+          "description": "Bid farewell to 2026 and welcome 2027 with a unique celebration at Cirque du Soleil JOYÀ. From 8:45 PM to 2:00 AM, enjoy champagne, the traditional 12 grapes celebration, the New Year's countdown, and a midnight toast with our artists. Continue the celebration at the AFTER PARTY AT NEKTAR, featuring DJ music until 2:00 AM. Additional beverages are not included.",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/mex/go/61fa2255-8ec9-4120-a388-484d695179f3?fac=MEX&locale=en-US&skin=joya_v2",
+          "dateNote": "",
+          "promotion": false,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2408,20 +2450,6 @@
           "upgrade": false
         },
         {
-          "title": "Kids ticket at $35",
-          "description": "Little ones, little prices on November performances. For ages 2 to 12. Minimum one full-price adult ticket required.",
-          "category": "Regular",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/f856bd2e-4a7f-4c0d-805a-4e47b45741d0/shop/select?locale=en-CA&skin=luzia_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
           "title": "Accessible Seating Tickets",
           "description": "If you need to purchase accessible seating tickets, click here.",
           "category": "Regular",
@@ -2432,6 +2460,20 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/1802386f-12a3-4ff0-bf31-f8d68cc63660/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Black Friday Offer",
+          "description": "Enjoy select seats for 79$ for 79 hours",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/189f6e5d-3946-4453-9aac-e7602953e845/shop/select?locale=en-CA&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2548,6 +2590,20 @@
           "promotion": true,
           "groupOnly": true,
           "upgrade": false
+        },
+        {
+          "title": "BLACK FRIDAY GROUP OFFER",
+          "description": "Book NOW and SAVE fees",
+          "category": "Groups",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/7185bb34-203d-4f89-9637-7c4d69397c8d/shop/select?locale=en-CA&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": true,
+          "groupOnly": true,
+          "upgrade": false
         }
       ]
     },
@@ -2604,6 +2660,20 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/63d23a46-2c9e-4501-9bee-21d2682ee9ca/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Black Friday Offer",
+          "description": "Enjoy select seats for 79$ for 79 hours!",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/0ad40af4-27d2-4fc6-9da6-bbdf18a1df86/shop/select?locale=en&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2706,6 +2776,20 @@
           "promotion": false,
           "groupOnly": true,
           "upgrade": false
+        },
+        {
+          "title": "BLACK FRIDAY GROUP OFFER",
+          "description": "Book NOW and SAVE fees",
+          "category": "Groups",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/5b52f2cc-6bf1-4bda-82f4-d203b6f77a1a/shop/select?locale=en&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": true,
+          "groupOnly": true,
+          "upgrade": false
         }
       ]
     },
@@ -2762,6 +2846,20 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/e9e133e1-0c1f-4173-bf86-b6ff17152f73/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Black Friday Offer",
+          "description": "Enjoy select seats for 79$ for 79 hours!",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/9630bead-b4fe-4d54-b134-206328d3f678/shop/select?locale=en&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2876,6 +2974,20 @@
           "url": "https://www.cirquedusoleil.com/usa/houston/luzia/group",
           "dateNote": "",
           "promotion": false,
+          "groupOnly": true,
+          "upgrade": false
+        },
+        {
+          "title": "BLACK FRIDAY GROUP OFFER",
+          "description": "Book NOW and SAVE fees",
+          "category": "Groups",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/ce9ba873-d48e-49fa-9a56-81503fbaa805/shop/select?locale=en&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": true,
           "groupOnly": true,
           "upgrade": false
         }
@@ -3330,8 +3442,8 @@
       "start": "2026-11-26",
       "end": "2026-11-29",
       "dates": "Nov 26-29, 2026",
-      "status": "On Sale",
-      "isPlaying": false,
+      "status": "Now Performing",
+      "isPlaying": true,
       "comingSoon": false,
       "currency": "EUR",
       "startingPrice": null,
@@ -5431,6 +5543,80 @@
       ]
     },
     {
+      "id": "14671",
+      "slug": "serie-hommage-leonard-cohen",
+      "name": "Tribute Series - Leonard Cohen",
+      "city": "Trois-Rivieres, QC",
+      "country": "CA",
+      "venue": "Amphithéâtre Cogeco",
+      "address": "100, des Draveurs Avenue, Trois-Rivières (Québec)",
+      "lat": 46.347061,
+      "lng": -72.532131,
+      "kind": "tour",
+      "start": "2027-07-14",
+      "end": "2027-08-14",
+      "dates": "Jul 14 - Aug 14, 2027",
+      "status": "On Sale",
+      "isPlaying": false,
+      "comingSoon": false,
+      "currency": "CAD",
+      "startingPrice": null,
+      "price": "",
+      "priceNote": "Price range is not published in the show feed. Check the official ticket calendar.",
+      "bookingUrl": "https://www.cirquedusoleil.com/canada/trois-rivieres/serie-hommage-leonard-cohen/buy-tickets",
+      "showUrl": "https://www.cirquedusoleil.com/serie-hommage-leonard-cohen",
+      "image": "https://www.cirquedusoleil.com/-/media/cds/images/shows/serie-hommage-2027/9264j_leo_miniature_560x560px.jpg?db=web&vs=1&hash=623B57E524374AECB8FDAF8E2A66AC12",
+      "imageAlt": "Tribute Series - Leonard Cohen",
+      "offers": [
+        {
+          "title": "Regular Tickets",
+          "description": "All tickets categories",
+          "category": "Regular",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [
+            "Maximum 9 tickets"
+          ],
+          "url": "https://billets.amphitheatrecogeco.com/atr/?locale=en-CA&skin=ampcogeco&fac=ATR#1c4816d6-a131-4a4b-9678-d6f848da3484",
+          "dateNote": "",
+          "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Accessible Seating Tickets",
+          "description": "If you need to purchase accessible seating tickets, click here.",
+          "category": "Regular",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://billets.amphitheatrecogeco.com/atr/?locale=en-CA&skin=ampcogeco&fac=ATR#42e7886f-30be-4644-aad2-62cc165d1b7c",
+          "dateNote": "",
+          "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Family Offer",
+          "description": "Enjoy this show with the whole family: save 20% when you buy 4 tickets, including at least one child ticket (ages 3–12) and one adult ticket. More info",
+          "category": "Regular",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [
+            "Minimum 4 tickets"
+          ],
+          "url": "https://billets.amphitheatrecogeco.com/atr/?locale=en-CA&skin=ampcogeco&fac=ATR#e47d7450-40bc-48c5-87a8-6b98d693c200",
+          "dateNote": "",
+          "promotion": true,
+          "groupOnly": false,
+          "upgrade": false
+        }
+      ]
+    },
+    {
       "id": "14536",
       "slug": "twas-the-night-before",
       "name": "'Twas the Night Before...",
@@ -5592,8 +5778,8 @@
       "start": "2026-11-25",
       "end": "2026-11-29",
       "dates": "Nov 25-29, 2026",
-      "status": "On Sale",
-      "isPlaying": false,
+      "status": "Now Performing",
+      "isPlaying": true,
       "comingSoon": false,
       "currency": "USD",
       "startingPrice": null,
@@ -5652,8 +5838,8 @@
       "start": "2026-11-25",
       "end": "2026-12-06",
       "dates": "Nov 25 - Dec 6, 2026",
-      "status": "On Sale",
-      "isPlaying": false,
+      "status": "Now Performing",
+      "isPlaying": true,
       "comingSoon": false,
       "currency": "USD",
       "startingPrice": null,
@@ -5726,8 +5912,8 @@
       "start": "2026-11-26",
       "end": "2026-12-06",
       "dates": "Nov 26 - Dec 6, 2026",
-      "status": "On Sale",
-      "isPlaying": false,
+      "status": "Now Performing",
+      "isPlaying": true,
       "comingSoon": false,
       "currency": "EUR",
       "startingPrice": null,
