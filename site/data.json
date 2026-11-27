@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T15:29:09.062Z",
+  "checkedAt": "2026-11-27T15:18:49.869Z",
   "catalogueCount": 19,
   "sources": [
     "https://www.cirquedusoleil.com/shows",
@@ -872,6 +872,20 @@
           "url": "https://lelolai.vibee.com/?utm_source=cirque&utm_medium=website&utm_campaign=lelolai_pr_27&utm_id=lelolai_pr_27&utm_term=onsale&utm_content=referral",
           "dateNote": "",
           "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Black Friday Offer",
+          "description": "Purchase your ticket to Cirque du Soleil LE LO LAI for a chance to win a VIP experience, including a Meet & Greet.",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://www.ticketera.com/home/cdslelolai/?utm_source=sfmc&utm_medium=email&utm_campaign=20261128_RSD_LELOLAI_NORTHAMERICA_SAN-JUAN-PR-US_ACTIVE_SEASONAL_LELOLAI_VIP-CONTEST&utm_id=1905607&RMID=1905607",
+          "dateNote": "",
+          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -1944,7 +1958,7 @@
         },
         {
           "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
+          "description": "Get up to 40% off regular tickets on select seats.​",
           "category": "Deals",
           "price": "",
           "text": "",
@@ -4385,7 +4399,7 @@
             "Maximum 9 tickets"
           ],
           "url": "https://www.vivien.sk/en/cirque-du-soleil-ovo-2027",
-          "dateNote": "*Extended from Feb 25 - 28, 2027",
+          "dateNote": "",
           "promotion": false,
           "groupOnly": false,
           "upgrade": false
@@ -4399,7 +4413,7 @@
           "terms": "",
           "conditions": [],
           "url": "https://www.cirquedusoleil.com/slovakia/bratislava/ovo/buy-tickets",
-          "dateNote": "*Extended from Feb 25 - 28, 2027",
+          "dateNote": "",
           "promotion": false,
           "groupOnly": false,
           "upgrade": false
@@ -6383,8 +6397,8 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Save up to 25% on your TWAS Detroit tickets with the code DEALS",
+          "title": "Cyber Monday Offer",
+          "description": "Save up to 30% on TWAS Detroit with the promo code CYBER",
           "category": "Deals",
           "price": "",
           "text": "",
@@ -6453,6 +6467,20 @@
           "url": "https://www.ticketmaster.com/explore/cirque-du-soleil-at-the-hippodrome-theatre",
           "dateNote": "",
           "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Black Friday Offer",
+          "description": "Save up to 30% on TWAS Baltimore tickets",
+          "category": "Deals",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://www.ticketmaster.com/explore/cirque-du-soleil-at-the-hippodrome-theatre",
+          "dateNote": "",
+          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
