@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T14:22:18.307Z",
+  "checkedAt": "2026-11-29T14:24:54.325Z",
   "catalogueCount": 19,
   "sources": [
     "https://www.cirquedusoleil.com/shows",
@@ -3481,20 +3481,6 @@
           "url": "https://losproduction.trium.fr/fr/t/-/event/66428",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 25% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://losproduction.trium.fr/en/t/-/event/66428",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
