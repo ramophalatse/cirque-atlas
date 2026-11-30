@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T14:24:54.325Z",
+  "checkedAt": "2026-11-30T17:10:06.586Z",
   "catalogueCount": 19,
   "sources": [
     "https://www.cirquedusoleil.com/shows",
@@ -588,14 +588,14 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Enjoy select seats for 79$ for 79 hours!",
+          "title": "Cyber Monday Offer",
+          "description": "Save up to 25%.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/7a869d70-cea9-4505-bc78-ebcbd48d0259/shop/select?locale=en&skin=echo_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/6dc8a6dd-0031-4cb3-a595-4ee0e6deb65c/shop/select?locale=en&skin=echo_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -872,20 +872,6 @@
           "url": "https://lelolai.vibee.com/?utm_source=cirque&utm_medium=website&utm_campaign=lelolai_pr_27&utm_id=lelolai_pr_27&utm_term=onsale&utm_content=referral",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Purchase your ticket to Cirque du Soleil LE LO LAI for a chance to win a VIP experience, including a Meet & Greet.",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketera.com/home/cdslelolai/?utm_source=sfmc&utm_medium=email&utm_campaign=20261128_RSD_LELOLAI_NORTHAMERICA_SAN-JUAN-PR-US_ACTIVE_SEASONAL_LELOLAI_VIP-CONTEST&utm_id=1905607&RMID=1905607",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -1832,20 +1818,6 @@
           "promotion": false,
           "groupOnly": true,
           "upgrade": false
-        },
-        {
-          "title": "BLACK FRIDAY GROUP OFFER",
-          "description": "Save up to 25% and receive up to 8 complimentary tickets",
-          "category": "Groups",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/8ecc04cc-6903-46d9-ab7c-2d694f3254e9/shop/select?locale=fr&skin=kooza_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
         }
       ],
       "supplement": {
@@ -2392,20 +2364,6 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Save up to 15%",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/go/71b5c3c1-6618-4ba6-be54-47182e5ad78e/shop/select?locale=en-CA&skin=ludo_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
           "title": "Special Group Pricing",
           "description": "The minimum pax to consider a group pricing is 20 or more.",
           "category": "Groups",
@@ -2478,14 +2436,14 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Enjoy select seats for 79$ for 79 hours",
+          "title": "Cyber Monday Offer",
+          "description": "Save up to 25%.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/189f6e5d-3946-4453-9aac-e7602953e845/shop/select?locale=en-CA&skin=luzia_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/091b54af-a27f-47cb-959e-4f95e56f31e7/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -2678,14 +2636,14 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Enjoy select seats for 79$ for 79 hours!",
+          "title": "Cyber Monday Offer",
+          "description": "Save up to 25%.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/0ad40af4-27d2-4fc6-9da6-bbdf18a1df86/shop/select?locale=en&skin=luzia_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/59a88622-3940-4141-8caa-29b6308a972f/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -2864,14 +2822,14 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Enjoy select seats for 79$ for 79 hours!",
+          "title": "Cyber Monday Offer",
+          "description": "Save up to 25%.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/9630bead-b4fe-4d54-b134-206328d3f678/shop/select?locale=en&skin=luzia_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/c6fe788c-38d3-4a07-97ce-83590b802a21/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -3437,66 +3395,6 @@
           "url": "https://www.cirquedusoleil.com/usa/las-vegas/o/group",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": true,
-          "upgrade": false
-        }
-      ]
-    },
-    {
-      "id": "14408",
-      "slug": "ovo",
-      "name": "OVO",
-      "city": "Paris, France",
-      "country": "FR",
-      "venue": "Adidas Arena",
-      "address": "56 Bd Ney, 75018 Paris, France",
-      "lat": 48.8998114381151,
-      "lng": 2.36099163361264,
-      "kind": "tour",
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "dates": "Nov 26-29, 2026",
-      "status": "Now Performing",
-      "isPlaying": true,
-      "comingSoon": false,
-      "currency": "EUR",
-      "startingPrice": null,
-      "price": "",
-      "priceNote": "Price range is not published in the show feed. Check the official ticket calendar.",
-      "bookingUrl": "https://www.cirquedusoleil.com/france/paris/ovo/buy-tickets",
-      "showUrl": "https://www.cirquedusoleil.com/ovo",
-      "image": "https://www.cirquedusoleil.com/-/media/cds/images/shows/ovo/revamp_2024/sp/thumbnails/ovo-thumb-454x454.jpg?db=web&vs=1&hash=F7EF1221561F247B218500D54A6D44F1",
-      "imageAlt": "Cirque du Soleil OVO",
-      "offers": [
-        {
-          "title": "Regular Tickets",
-          "description": "All tickets categories",
-          "category": "Regular",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
-          "url": "https://losproduction.trium.fr/fr/t/-/event/66428",
-          "dateNote": "",
-          "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Standard Group Offer",
-          "description": "Additional discounts when purchasing 10 or more tickets.",
-          "category": "Groups",
-          "price": "",
-          "text": "Special Group Rates",
-          "terms": "",
-          "conditions": [
-            "Minimum 10 tickets"
-          ],
-          "url": "https://www.cirquedusoleil.com/france/paris/ovo/buy-tickets",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": true,
           "upgrade": false
         }
@@ -5691,80 +5589,6 @@
       ]
     },
     {
-      "id": "14533",
-      "slug": "twas-the-night-before",
-      "name": "'Twas the Night Before...",
-      "city": "Tampa, FL",
-      "country": "US",
-      "venue": "Straz Center for the Performing Arts",
-      "address": "1010 N Macinnes Pl, Tampa, FL 33602, United States",
-      "lat": 27.9516698772456,
-      "lng": -82.4639978269907,
-      "kind": "seasonal",
-      "start": "2026-11-18",
-      "end": "2026-11-29",
-      "dates": "Nov 18-29, 2026",
-      "status": "Now Performing",
-      "isPlaying": true,
-      "comingSoon": false,
-      "currency": "USD",
-      "startingPrice": null,
-      "price": "",
-      "priceNote": "Price range is not published in the show feed. Check the official ticket calendar.",
-      "bookingUrl": "https://www.cirquedusoleil.com/usa/tampa/twas-the-night-before/buy-tickets",
-      "showUrl": "https://www.cirquedusoleil.com/twas-the-night-before",
-      "image": "https://www.cirquedusoleil.com/-/media/cds/images/shows/twas-the-night-before/thumbnail/twas_thumbnail_454x454.jpg?db=web&vs=1&hash=066BFF88BBA8EE781FA8E2CDA5328449",
-      "imageAlt": "'Twas the Night Before...",
-      "offers": [
-        {
-          "title": "Regular Tickets",
-          "description": "All tickets categories",
-          "category": "Regular",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
-          "url": "https://www.strazcenter.org/events/2627-season/broadway/twas-the-night-before-christmas/",
-          "dateNote": "",
-          "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 25% for TWAS` second week performances tickets using the promo code STRAZ",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.strazcenter.org/events/2627-season/broadway/twas-the-night-before-christmas/",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Standard Group Offer",
-          "description": "Save on booking of 10 tickets or more.",
-          "category": "Groups",
-          "price": "",
-          "text": "Special Group Rates",
-          "terms": "",
-          "conditions": [
-            "Minimum 10 tickets"
-          ],
-          "url": "https://www.cirquedusoleil.com/usa/tampa/twas-the-night-before/buy-tickets",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
-        }
-      ]
-    },
-    {
       "id": "14558",
       "slug": "twas-the-night-before",
       "name": "'Twas the Night Before...",
@@ -5889,80 +5713,6 @@
             "Minimum 10 tickets"
           ],
           "url": "https://www.cirquedusoleil.com/usa/durham/twas-the-night-before/buy-tickets",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
-        }
-      ]
-    },
-    {
-      "id": "14540",
-      "slug": "twas-the-night-before",
-      "name": "'Twas the Night Before...",
-      "city": "Indianapolis, IN",
-      "country": "US",
-      "venue": "Murat Theatre",
-      "address": "502 N New Jersey St, Indianapolis, IN 46204, United States",
-      "lat": 39.774446494261,
-      "lng": -86.1509488214582,
-      "kind": "seasonal",
-      "start": "2026-11-25",
-      "end": "2026-11-29",
-      "dates": "Nov 25-29, 2026",
-      "status": "Now Performing",
-      "isPlaying": true,
-      "comingSoon": false,
-      "currency": "USD",
-      "startingPrice": null,
-      "price": "",
-      "priceNote": "Price range is not published in the show feed. Check the official ticket calendar.",
-      "bookingUrl": "https://www.cirquedusoleil.com/usa/indianapolis/twas-the-night-before/buy-tickets",
-      "showUrl": "https://www.cirquedusoleil.com/twas-the-night-before",
-      "image": "https://www.cirquedusoleil.com/-/media/cds/images/shows/twas-the-night-before/thumbnail/twas_thumbnail_454x454.jpg?db=web&vs=1&hash=066BFF88BBA8EE781FA8E2CDA5328449",
-      "imageAlt": "'Twas the Night Before...",
-      "offers": [
-        {
-          "title": "Regular Tickets",
-          "description": "All tickets categories",
-          "category": "Regular",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
-          "url": "https://www.ticketmaster.com/venue/42026?attractionId=2663490",
-          "dateNote": "",
-          "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Tickets starting at $49 all in",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketmaster.com/venue/42026?attractionId=2663490&_gl=1*ya0sxz*_gcl_aw*R0NMLjE3OTE0ODQxMzUuQ2p3S0NBandfcHpXQmhBa0Vpd0F3RENpMVVERzhPdmlhSkdJaG9mWHRKbGJOaWt0cVFicXRCMTRIMkM5cXJ0YXVfdnJCUWN0YVBUVjBob0NpdllRQXZEX0J3RQ..*_gcl_au*MTQyMzQ1NDU4OS4xNzk0Nzg5NTAy*_ga*MTkyMTIwNDIyNS4xNzcxMTk3MDk4*_ga_DVBKD0H3VF*czE3OTU4MDg3NDMkbzMyMiRnMSR0MTc5NTgwODkzOCRqNDMkbDAkaDE3NTkwNzY0ODE.*_fplc*YzJQUlczUFJna1ZxRnV3Wk5nVjd1b0taT1VVcGI2cGpTc1ZpZ3BkWXhheHQ4ZHFMWmE0ZlJIMlBPVlpuanFKJTJCTXpTR1lDWlBzNTg1enh3VWZsazh2MEh5b3Jxd1hlJTJGT0NENks1ZzFDY0tQaGpiMERvWEtLWWNUUlZTZVBrZyUzRCUzRA..",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Standard Group Offer",
-          "description": "Save on booking of 10 tickets or more.",
-          "category": "Groups",
-          "price": "",
-          "text": "Special Group Rates",
-          "terms": "",
-          "conditions": [
-            "Minimum 10 tickets"
-          ],
-          "url": "https://www.cirquedusoleil.com/usa/indianapolis/twas-the-night-before/buy-tickets",
           "dateNote": "",
           "promotion": true,
           "groupOnly": true,
