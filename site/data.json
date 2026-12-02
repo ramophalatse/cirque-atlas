@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T17:10:06.586Z",
+  "checkedAt": "2026-12-02T00:01:32.883Z",
   "catalogueCount": 19,
   "sources": [
     "https://www.cirquedusoleil.com/shows",
@@ -39,9 +39,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.eventim.com.br/clubcirquealegriacwb",
           "dateNote": "",
           "promotion": false,
@@ -83,9 +81,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.puntoticket.com/evento/cirque-du-soleil-alegria",
           "dateNote": "",
           "promotion": false,
@@ -108,7 +104,7 @@
       "start": "2027-08-28",
       "end": "2027-10-10",
       "dates": "Aug 28 - Oct 10, 2027",
-      "status": "Pre Sale",
+      "status": "On Sale",
       "isPlaying": false,
       "comingSoon": false,
       "currency": "CAD",
@@ -127,10 +123,8 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/b02317e7-2a3a-4205-a973-9a7bc15b2a1f/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -144,7 +138,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/fab2ba62-0a8e-4e62-b735-4a96d7637c5c/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -158,7 +152,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/35b3b341-d60b-451f-9613-896cb7c591b9/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -166,13 +160,13 @@
         },
         {
           "title": "VIP Experience",
-          "description": "Exceptional Show. Exceptional Outing. Enhance your ALEGRIA experience with exclusive access, premium hospitality and unforgettable moments. The VIP Experience begins 60 minutes before the performance and continues throughout the 25-minute intermission.",
+          "description": "Exceptional Show. Exceptional Outing. Enhance your Alegría experience with exclusive access, premium hospitality and unforgettable moments. The VIP Experience begins 60 minutes before the performance and continues throughout the 25-minute intermission.",
           "category": "VIP & Experiences",
           "price": "",
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/93bb7faa-4789-4fac-8bd3-ab2692dd951b/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -180,13 +174,13 @@
         },
         {
           "title": "VIP + Backstage Experience",
-          "description": "Experience the ultimate level in hospitality. Discover Alegria like never before with this package combining a VIP Experience with Backstage access for an evening unlike any other. Starts 90 minutes before the performance.",
+          "description": "Experience the ultimate level in hospitality. Discover Alegría like never before with this package combining a VIP Experience with Backstage access for an evening unlike any other. Starts 90 minutes before the performance.",
           "category": "VIP & Experiences",
           "price": "",
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/3dc278c2-2b84-41c3-8883-e5d9319b5c4c/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -200,7 +194,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/67a3a13a-e70a-4045-a6ce-ac28ab8c1e49/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -214,7 +208,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/c0fea191-02a7-4cb2-a0c0-be257ebff5a2/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -228,7 +222,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/calgary/alegria/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/d0790b49-aa68-4f29-85de-9eb08f08ea44/shop/select?locale=en-CA&skin=alegria_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -299,9 +293,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/cd945572-a182-4f66-b18e-4060f9726752/shop/select?locale=en&skin=alize_v2",
           "dateNote": "",
           "promotion": false,
@@ -319,20 +311,6 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/c1fc79d4-94c0-4b89-ad4c-0cb5ea431eb1/shop/select?locale=en&skin=alize_v2",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 30% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/3befa289-d864-4313-877f-63861a48ac78/shop/select?locale=en&skin=alize_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -392,9 +370,7 @@
           "price": "From $86 USD / ticket",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/df8af1a8-2f58-4613-a225-6e58c02e9c3d/shop/select?locale=en&skin=auana_v2",
           "dateNote": "",
           "promotion": false,
@@ -520,9 +496,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketmaster.com.mx/gran-carpa-santa-fe-boletos-mexico/venue/499872",
           "dateNote": "",
           "promotion": false,
@@ -564,9 +538,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/c4000481-473e-4f80-827e-e9fe9c631c50/shop/select?locale=en&skin=echo_v2",
           "dateNote": "",
           "promotion": false,
@@ -584,20 +556,6 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/80ec32e2-2d70-4cd8-9d47-41e0b5308af2/shop/select?locale=en&skin=echo_v2",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Cyber Monday Offer",
-          "description": "Save up to 25%.",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/6dc8a6dd-0031-4cb3-a595-4ee0e6deb65c/shop/select?locale=en&skin=echo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -700,20 +658,6 @@
           "promotion": true,
           "groupOnly": true,
           "upgrade": false
-        },
-        {
-          "title": "BLACK FRIDAY GROUP OFFER",
-          "description": "Book NOW and SAVE fees",
-          "category": "Groups",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/8c44e286-f328-40ab-822a-1ea7464ba412/shop/select?locale=en&skin=echo_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
         }
       ]
     },
@@ -750,9 +694,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketone.it/artist/cirque-du-soleil/?cityname=Milano",
           "dateNote": "",
           "promotion": false,
@@ -794,9 +736,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketone.it/artist/cirque-du-soleil/?cityname=Trieste",
           "dateNote": "",
           "promotion": false,
@@ -838,9 +778,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketera.com/events/detail/cirque-du-soleil-le-lo-lai",
           "dateNote": "",
           "promotion": false,
@@ -910,9 +848,7 @@
           "price": "From $69 USD / ticket",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/9c5fd8be-f26f-4942-b331-7a2a20d1fc09?locale=en-US&skin=wdi",
           "dateNote": "",
           "promotion": false,
@@ -1024,9 +960,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/651459d4-839f-4c41-a124-e7e81979b671/shop/select?locale=en-CA&skin=utopia_v2",
           "dateNote": "",
           "promotion": false,
@@ -1196,9 +1130,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/8951ee4f-0d01-4305-ae10-8edcad03e47c/shop/select?locale=en-CA&skin=utopia_v2",
           "dateNote": "",
           "promotion": false,
@@ -1269,7 +1201,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/8afa52d9-f922-45ae-8859-e3afafb60c92/shop/select?locale=en-CA&skin=utopia_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/1ff207af-7d73-4b8e-8b13-73375b8bf017/shop/select?locale=en-CA&skin=utopia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -1410,9 +1342,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/mex?fac=MEX&locale=en&skin=joya_v2#20c6c0e3-76bf-42cf-9c81-1034f6a13160",
           "dateNote": "",
           "promotion": false,
@@ -1442,20 +1372,6 @@
           "terms": "Discover exclusive benefits for Quintana Roo residents and enjoy the ultimate theatrical and gastronomic family adventure in Riviera Maya. Purchase your 2025 tickets and get 30% off with code Local30.",
           "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/mex?fac=MEX&locale=en-US&skin=joya_v2#/940a66ba-e687-41e9-af6d-73ceeba29963",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 30%. Code: BF30.",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/mex/go/2b43c89f-204d-443b-8b5e-1a9f4d339854?fac=MEX&locale=en&skin=joya_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -1552,9 +1468,7 @@
           "price": "From $69 USD / ticket",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://mgmgrand.mgmresorts.com/redirect/show-name/ka-by-cirque-du-soleil ",
           "dateNote": "",
           "promotion": false,
@@ -1638,9 +1552,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/198f67f6-4cb5-4143-af29-ffbfaf1e48dc/shop/select?locale=en&skin=kooza_v2",
           "dateNote": "",
           "promotion": false,
@@ -1662,16 +1574,16 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Get up to 30% off regular tickets on select seats.​",
+          "title": "CHILD TICKET $49.90*",
+          "description": "Experience KOOZA with a special price on selected price levels * plus fees and charges",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/fbc10316-35b8-495a-adf2-9c9f5a313b52/shop/select?locale=en&skin=kooza_v2",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/29360029-daaf-45ab-ad62-c5a1f4199ee2/shop/select?locale=en&skin=kooza_v2",
           "dateNote": "",
-          "promotion": true,
+          "promotion": false,
           "groupOnly": false,
           "upgrade": false
         },
@@ -1861,9 +1773,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://l-tike.com/st1/kooza_in-tokyo",
           "dateNote": "",
           "promotion": false,
@@ -1905,9 +1815,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/c42a80f3-b351-484b-8eee-2bf3ca3a4cf0/shop/select?locale=en&skin=kurios_v2",
           "dateNote": "",
           "promotion": false,
@@ -1929,14 +1837,16 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Get up to 40% off regular tickets on select seats.​",
+          "title": "Friend Pack 20%",
+          "description": "Share the experience with family or friends and enjoy 20% off.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/615b18a8-5b89-4eb1-ab40-50d00bad21cd/shop/select?locale=en&skin=kurios_v2",
+          "conditions": [
+            "Minimum 4 tickets"
+          ],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/f0753bfe-2364-402b-85ae-91f1d73f525a/shop/select?locale=en&skin=kurios_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -2027,20 +1937,6 @@
           "promotion": false,
           "groupOnly": true,
           "upgrade": false
-        },
-        {
-          "title": "BLACK FRIDAY GROUP OFFER",
-          "description": "Save up to 25% and receive up to 8 complimentary tickets",
-          "category": "Groups",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/9c082692-add0-4d2a-8317-96aed3eac564/shop/select?locale=en&skin=kurios_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
         }
       ],
       "supplement": {
@@ -2084,9 +1980,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/a62aa80c-93b4-4bc5-8450-177a2046fcc7/shop/select?locale=en&skin=kurios_v2",
           "dateNote": "",
           "promotion": false,
@@ -2104,20 +1998,6 @@
           "url": "https://www.cirquedusoleil.com/united-kingdom/london/kurios/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 25% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/24fcfad6-b0e3-4514-84ae-2bff8d820df5/shop/select?locale=en&skin=kurios_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2234,20 +2114,6 @@
           "url": "https://www.cirquedusoleil.com/united-kingdom/london/kurios/group",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": true,
-          "upgrade": false
-        },
-        {
-          "title": "BLACK FRIDAY GROUP OFFER",
-          "description": "Save up to 25% and receive up to 8 complimentary tickets",
-          "category": "Groups",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/b4f715f4-17fb-45aa-81a3-8504b2341c18/shop/select?locale=en&skin=kurios_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": true,
           "upgrade": false
         }
@@ -2412,9 +2278,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/43db729a-8c0b-452f-990c-5a38f4e42c17/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
@@ -2432,20 +2296,6 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/1802386f-12a3-4ff0-bf31-f8d68cc63660/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Cyber Monday Offer",
-          "description": "Save up to 25%.",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/091b54af-a27f-47cb-959e-4f95e56f31e7/shop/select?locale=en-CA&skin=luzia_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2562,20 +2412,6 @@
           "promotion": true,
           "groupOnly": true,
           "upgrade": false
-        },
-        {
-          "title": "BLACK FRIDAY GROUP OFFER",
-          "description": "Book NOW and SAVE fees",
-          "category": "Groups",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/7185bb34-203d-4f89-9637-7c4d69397c8d/shop/select?locale=en-CA&skin=luzia_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
         }
       ]
     },
@@ -2612,9 +2448,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/32b66f61-e873-440d-8018-92407ee19bc4/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
@@ -2632,20 +2466,6 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/63d23a46-2c9e-4501-9bee-21d2682ee9ca/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Cyber Monday Offer",
-          "description": "Save up to 25%.",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/59a88622-3940-4141-8caa-29b6308a972f/shop/select?locale=en&skin=luzia_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2748,20 +2568,6 @@
           "promotion": false,
           "groupOnly": true,
           "upgrade": false
-        },
-        {
-          "title": "BLACK FRIDAY GROUP OFFER",
-          "description": "Book NOW and SAVE fees",
-          "category": "Groups",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/5b52f2cc-6bf1-4bda-82f4-d203b6f77a1a/shop/select?locale=en&skin=luzia_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
         }
       ]
     },
@@ -2798,9 +2604,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/5cb96b1d-8491-44ae-acfe-79c5c11f58cf/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
@@ -2818,20 +2622,6 @@
           "url": "https://tickets.cirquedusoleil.com/shop/#/e9e133e1-0c1f-4173-bf86-b6ff17152f73/shop/select?locale=en&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Cyber Monday Offer",
-          "description": "Save up to 25%.",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/c6fe788c-38d3-4a07-97ce-83590b802a21/shop/select?locale=en&skin=luzia_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -2948,20 +2738,6 @@
           "promotion": false,
           "groupOnly": true,
           "upgrade": false
-        },
-        {
-          "title": "BLACK FRIDAY GROUP OFFER",
-          "description": "Book NOW and SAVE fees",
-          "category": "Groups",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/ce9ba873-d48e-49fa-9a56-81503fbaa805/shop/select?locale=en&skin=luzia_v2",
-          "dateNote": "",
-          "promotion": true,
-          "groupOnly": true,
-          "upgrade": false
         }
       ]
     },
@@ -2979,7 +2755,7 @@
       "start": "2027-05-26",
       "end": "2027-06-27",
       "dates": "May 26 - Jun 27, 2027",
-      "status": "Pre Sale",
+      "status": "On Sale",
       "isPlaying": false,
       "comingSoon": false,
       "currency": "CAD",
@@ -2998,10 +2774,8 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/992da4f0-e944-4a91-b8f8-3c49407e2dcf/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -3015,11 +2789,39 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/0799cbc7-73d7-444a-90a2-4678dbd216d5/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
           "upgrade": false
+        },
+        {
+          "title": "VIP Experience",
+          "description": "Exceptional Show. Exceptional Outing.",
+          "category": "Regular",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/684fd01c-c9ba-4f6e-8222-b9e3f24135f5/shop/select?locale=en-CA&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": false,
+          "groupOnly": false,
+          "upgrade": false
+        },
+        {
+          "title": "Meet our Artists",
+          "description": "Don't just watch them on stage. Meet them! Upgrade your ticket for just $29 and access an exclusive post-show artist meeting opportunity.",
+          "category": "Regular",
+          "price": "",
+          "text": "",
+          "terms": "",
+          "conditions": [],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/9a7bba35-f5d6-496e-af1e-576f1e6dba04/shop/select?locale=en-CA&skin=luzia_v2",
+          "dateNote": "",
+          "promotion": false,
+          "groupOnly": false,
+          "upgrade": true
         },
         {
           "title": "PLUS",
@@ -3029,21 +2831,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
-          "dateNote": "",
-          "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "VIP Experience",
-          "description": "Exceptional Show. Exceptional Outing.",
-          "category": "VIP & Experiences",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/96d275fd-b7b8-48bc-8a25-f9fc09b99a2b/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -3057,7 +2845,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/4bebf517-c467-4b83-ba94-a95aa5b2d911/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -3071,7 +2859,7 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/8e2ae1d0-8dcb-4b3d-8720-5fcc51fdd2d7/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
@@ -3085,25 +2873,11 @@
           "text": "",
           "terms": "",
           "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
+          "url": "https://tickets.cirquedusoleil.com/shop/#/db367ffc-2ef8-4b47-932e-0bd05b7fe260/shop/select?locale=en-CA&skin=luzia_v2",
           "dateNote": "",
           "promotion": false,
           "groupOnly": false,
           "upgrade": false
-        },
-        {
-          "title": "Meet our Artists",
-          "description": "Don't just watch them on stage. Meet them! Upgrade your ticket for just $29 and access an exclusive post-show artist meeting opportunity.",
-          "category": "VIP & Experiences",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.cirquedusoleil.com/canada/edmonton/luzia/buy-tickets",
-          "dateNote": "",
-          "promotion": false,
-          "groupOnly": false,
-          "upgrade": true
         }
       ]
     },
@@ -3140,9 +2914,7 @@
           "price": "From $99 USD / ticket",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://mandalaybay.mgmresorts.com/redirect/show-name/michael-jackson-one",
           "dateNote": "",
           "promotion": false,
@@ -3226,9 +2998,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.treasureisland.com/tim/#/16ba9c12-2165-4bbf-9d01-14ec8cc29854/shop/select?fac=TIM&locale=en-US&skin=mystere_v2 ",
           "dateNote": "",
           "promotion": false,
@@ -3347,9 +3117,7 @@
           "price": "From $125 USD / ticket",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://bellagio.mgmresorts.com/redirect/show-name/o-by-cirque-du-soleil",
           "dateNote": "",
           "promotion": false,
@@ -3433,9 +3201,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://losproduction.trium.fr/fr/t/-/event/65927",
           "dateNote": "",
           "promotion": false,
@@ -3453,20 +3219,6 @@
           "url": "https://www.cirquedusoleil.com/france/nantes/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://losproduction.trium.fr/en/t/-/event/65927",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -3505,9 +3257,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://losproduction.trium.fr/fr/t/-/event/65864",
           "dateNote": "",
           "promotion": false,
@@ -3529,13 +3279,15 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Get up to 25% off regular tickets on select seats.​",
+          "title": "Family & Friends Pack",
+          "description": "Enjoy our Family & Friends offer! Save up to 15% when purchasing 4 to 8 tickets for select performances and categories.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [],
+          "conditions": [
+            "Minimum 4 tickets"
+          ],
           "url": "https://losproduction.trium.fr/en/t/-/event/65864",
           "dateNote": "",
           "promotion": true,
@@ -3577,9 +3329,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/ac4aefb0-b229-486b-b6fa-db5445a2926e/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -3601,14 +3351,16 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
+          "title": "Family & Friends Pack",
+          "description": "Enjoy our Family & Friends offer! Save up to 15% when purchasing 4 to 10 tickets for select performances and categories.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/ef7d163d-303f-4723-b0c7-e4c32deb514d/shop/select?locale=en&skin=ovo_v2",
+          "conditions": [
+            "Minimum 4 tickets"
+          ],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/6d6d0397-7673-4eb9-a9a6-a4c6c5ea413e/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -3665,9 +3417,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketline.pt/evento/104878",
           "dateNote": "",
           "promotion": false,
@@ -3685,20 +3435,6 @@
           "url": "https://www.cirquedusoleil.com/portugal/porto/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketline.pt/evento/cirquedusoleil-ovo-104878",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -3737,9 +3473,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/4090e732-1406-417a-a8cb-03e9285e2053/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -3761,14 +3495,16 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
+          "title": "Family & Friends Pack",
+          "description": "Enjoy our Family & Friends offer! Save up to 15% when purchasing 4 to 10 tickets for select performances and categories.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/edf03420-4477-421a-ba69-75c382761324/shop/select?locale=en&skin=ovo_v2",
+          "conditions": [
+            "Minimum 4 tickets"
+          ],
+          "url": "https://tickets.cirquedusoleil.com/shop/#/2d7c836c-c29d-4737-af75-cfb51a304db4/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": true,
           "groupOnly": false,
@@ -3825,9 +3561,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://losproduction.trium.fr/fr/t/-/event/67926",
           "dateNote": "",
           "promotion": false,
@@ -3849,13 +3583,15 @@
           "upgrade": false
         },
         {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
+          "title": "Family & Friends Pack",
+          "description": "Enjoy our Family & Friends offer! Save up to 15% when purchasing 4 to 10 tickets for select performances and categories.",
           "category": "Deals",
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [],
+          "conditions": [
+            "Minimum 4 tickets"
+          ],
           "url": "https://losproduction.trium.fr/en/t/-/event/67926",
           "dateNote": "",
           "promotion": true,
@@ -3897,9 +3633,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/0bda0138-9168-4734-8404-2d9796a61864/shop/select?locale=de&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -3917,20 +3651,6 @@
           "url": "https://www.cirquedusoleil.com/germany/munich/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/3751d4f6-63dd-4900-833f-29ee7100c2b8/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -3985,9 +3705,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/54814bfb-a222-49a4-9fc2-f7ad7c23501a/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4005,20 +3723,6 @@
           "url": "https://www.cirquedusoleil.com/germany/oberhausen/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/fd1b285a-1452-4703-809a-74303f9e29f9/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4073,9 +3777,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/36ef958a-3716-483b-ad75-b0163eff4681/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4093,20 +3795,6 @@
           "url": "https://www.cirquedusoleil.com/germany/stuttgart/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/c84af86c-e66d-496f-803c-7f9cb4c991a1/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4161,9 +3849,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/47d307c9-c1e2-4970-a182-fd4a3d6d17ab/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4181,20 +3867,6 @@
           "url": "https://www.cirquedusoleil.com/switzerland/zurich/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/56eec9a9-91d5-45f0-8970-74a1cd25f400/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4279,9 +3951,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.vivien.sk/en/cirque-du-soleil-ovo-2027",
           "dateNote": "",
           "promotion": false,
@@ -4337,9 +4007,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/4ed8ca9d-9078-408f-b904-2c6a93370ab2/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4357,20 +4025,6 @@
           "url": "https://www.cirquedusoleil.com/germany/hanover/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/1c339869-24fc-40d1-8bc5-a540826a831a/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4425,9 +4079,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.livenation.hu/ovo-cirque-du-soleil-tickets-adp907782",
           "dateNote": "",
           "promotion": false,
@@ -4445,20 +4097,6 @@
           "url": "https://www.cirquedusoleil.com/hungary/budapest/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 21% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.livenation.hu/en/tickets/cirque-du-soleil-ovo-budapest-events-edp1697158",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -4497,9 +4135,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.cirquedusoleil.com/switzerland/geneva/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
@@ -4517,20 +4153,6 @@
           "url": "https://www.cirquedusoleil.com/switzerland/geneva/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketcorner.ch/en/artist/cirque-du-soleil-ovo/cirque-du-soleil-ovo-4125359/",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -4569,9 +4191,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/82d70e73-2a4e-4f12-b5ae-e0a3fc9c0278/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4589,20 +4209,6 @@
           "url": "https://www.cirquedusoleil.com/germany/frankfurt/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/a10283e3-eb6e-4e0f-8f81-b743307b54f8/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4657,9 +4263,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/ef688e40-b0bf-4f7f-9990-a7aac99dd126/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4677,20 +4281,6 @@
           "url": "https://www.cirquedusoleil.com/germany/bremen/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/bfc4cff3-5800-42aa-8ba5-e5704f733075/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4745,9 +4335,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/f32bdc74-c829-4426-96de-58d8fdef7a40/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4765,20 +4353,6 @@
           "url": "https://www.cirquedusoleil.com/germany/hamburg/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/66360bb7-fe34-461a-a3fc-628b182f685b/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4833,9 +4407,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/4184af3d-f21f-449d-b929-6bec824968d3/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4853,20 +4425,6 @@
           "url": "https://www.cirquedusoleil.com/austria/vienna/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/8b5b03ed-dc81-496b-a379-126ee2b2b5c7/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -4921,9 +4479,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/612e041d-58cd-453d-93a4-7d7b51c1fea1/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -4941,20 +4497,6 @@
           "url": "https://www.cirquedusoleil.com/germany/leipzig/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/193ff46b-6fb1-496f-9c83-b2a1994a641b/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -5009,9 +4551,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/4215388b-2a56-4219-a5f9-3095548d0814/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -5029,20 +4569,6 @@
           "url": "https://www.cirquedusoleil.com/germany/cologne/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/0a930c17-ee76-45bd-81ed-1e9733e0dabd/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -5097,9 +4623,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/fa8fe23a-37b0-4e98-b559-4f4912361bb1/shop/select?locale=en&skin=ovo_v2",
           "dateNote": "",
           "promotion": false,
@@ -5117,20 +4641,6 @@
           "url": "https://www.cirquedusoleil.com/germany/nuremberg/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 20% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/#/5f8e4e0e-143a-4ef0-a472-304c642a5258/shop/select?locale=en&skin=ovo_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -5185,9 +4695,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://losproduction.trium.fr/fr/t/-/event/69858",
           "dateNote": "",
           "promotion": false,
@@ -5205,20 +4713,6 @@
           "url": "https://www.cirquedusoleil.com/france/clermont-ferrand/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://losproduction.trium.fr/en/t/-/event/69858",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -5257,9 +4751,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.eventim.hr/eventseries/cirque-du-solei-ovo-4228739/?affiliate=H2N",
           "dateNote": "",
           "promotion": false,
@@ -5277,20 +4769,6 @@
           "url": "https://www.cirquedusoleil.com/croatia/zagreb/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.eventim.hr/eventseries/cirque-du-soleil-ovo-4282047/",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -5329,9 +4807,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://losproduction.trium.fr/fr/t/-/event/70755",
           "dateNote": "",
           "promotion": false,
@@ -5349,20 +4825,6 @@
           "url": "https://www.cirquedusoleil.com/france/bordeaux/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://losproduction.trium.fr/en/t/-/event/70755",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -5401,9 +4863,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://losproduction.trium.fr/fr/t/-/event/70820",
           "dateNote": "",
           "promotion": false,
@@ -5421,20 +4881,6 @@
           "url": "https://www.cirquedusoleil.com/france/toulouse/ovo/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://losproduction.trium.fr/en/t/-/event/70820",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -5473,9 +4919,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://billets.amphitheatrecogeco.com/atr/?locale=en-CA&skin=ampcogeco&fac=ATR#1c4816d6-a131-4a4b-9678-d6f848da3484",
           "dateNote": "",
           "promotion": false,
@@ -5547,26 +4991,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://ppac.evenue.net/events/TWAS",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 25% on TWAS Providence tickets with the code NICHOLAS",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://ppac.evenue.net/promotions",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -5621,26 +5049,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.stadsschouwburg-antwerpen.be/en/event/cirque-du-soleil-e0a9ffd0",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.stadsschouwburg-antwerpen.be/en/event/cirque-du-soleil-e0a9ffd0/571f3f383d300f11b89cb1aac5824724",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
@@ -5679,26 +5091,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketmaster.com/twas-the-night-before-by-cirque-du-soleil-tickets/artist/2663490?venueId=369510",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 20% on TWAS Durham tickets",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketmaster.com/artist/2663490?venueId=369510&camefrom=CFC_DPAC_TWASTHENIGHTBEFORE&list_view=1&brand=durham&_gl=1*3dpwwn*_gcl_au*MTQzMTQ2MjU5LjE3OTM5ODgyMDguLS4tLjE3OTM5ODgyMDguMTQ3NTI0NzAxNy4xNzk0NDIxNTkyLjE3OTQ1MDEzMzI.*_ga*NTM2MTgxMjM4LjE3OTM5ODgyMDg.*_ga_76HDSCQ10V*czE3OTQ0OTkyNTIkbzE5JGcxJHQxNzk0NTAxMzM1JGo1NiRsMCRoOTQ3NjMyNjg1",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -5734,8 +5130,8 @@
       "start": "2026-12-02",
       "end": "2026-12-13",
       "dates": "Dec 2-13, 2026",
-      "status": "On Sale",
-      "isPlaying": false,
+      "status": "Now Performing",
+      "isPlaying": true,
       "comingSoon": false,
       "currency": "USD",
       "startingPrice": null,
@@ -5753,26 +5149,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.foxtheatre.org/events/detail/twas-the-night-before-2026",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 25% when you purchase two or more tickets with the code THANKS",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://foxtheatre.evenue.net/promotions",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -5808,8 +5188,8 @@
       "start": "2026-12-02",
       "end": "2026-12-13",
       "dates": "Dec 2-13, 2026",
-      "status": "On Sale",
-      "isPlaying": false,
+      "status": "Now Performing",
+      "isPlaying": true,
       "comingSoon": false,
       "currency": "USD",
       "startingPrice": null,
@@ -5827,26 +5207,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.cincinnatiarts.org/events/detail/twas-the-night-before ",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save 15$ on TWAS Cincinnati tickets with promo code BF2026",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://cincinnatiarts.evenue.net/promotions",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -5901,9 +5265,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://tickets.cirquedusoleil.com/shop/#/0e0be559-805b-4b11-9e1e-93dbd61460f4/shop/select?locale=en&skin=twas_v2",
           "dateNote": "",
           "promotion": false,
@@ -5921,20 +5283,6 @@
           "url": "https://www.cirquedusoleil.com/netherlands/the-hague/twas-the-night-before/buy-tickets",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Get up to 15% off regular tickets on select seats.​",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://tickets.cirquedusoleil.com/shop/go/cb44a731-dfe2-47f3-9833-29c3924bf9c1/shop/select?locale=en&skin=twas_v2",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -6005,26 +5353,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketmaster.ca/twas-the-night-before-by-cirque-tickets/artist/2663490?venueId=131106",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 15% for TWAS Toronto tickets",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketmaster.ca/twas-the-night-before-by-cirque-tickets/artist/2663490?venueId=131106&did=bf15",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -6079,9 +5411,7 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketmaster.com/twas-the-night-before-by-cirque/artist/2663490?&venueId=237641",
           "dateNote": "",
           "promotion": false,
@@ -6137,26 +5467,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketmaster.com/twas-the-night-before-by-cirque/artist/2663490?&venueId=65547",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 30% on TWAS Detroit with the promo code CYBER",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketmaster.com/twas-the-night-before-by-cirque-tickets/artist/2663490?venueId=65547&list_view=1",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         },
@@ -6211,26 +5525,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
-          "url": "https://www.ticketmaster.com/explore/cirque-du-soleil-at-the-hippodrome-theatre",
-          "dateNote": "",
-          "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 30% on TWAS Baltimore tickets",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
           "conditions": [],
           "url": "https://www.ticketmaster.com/explore/cirque-du-soleil-at-the-hippodrome-theatre",
           "dateNote": "",
-          "promotion": true,
+          "promotion": false,
           "groupOnly": false,
           "upgrade": false
         },
@@ -6285,26 +5583,10 @@
           "price": "",
           "text": "",
           "terms": "",
-          "conditions": [
-            "Maximum 9 tickets"
-          ],
+          "conditions": [],
           "url": "https://www.ticketmaster.com/twas-the-night-before-by-cirque/artist/2663490?&venueId=17098",
           "dateNote": "",
           "promotion": false,
-          "groupOnly": false,
-          "upgrade": false
-        },
-        {
-          "title": "Black Friday Offer",
-          "description": "Save up to 20% on your TWAS Philadelphia tickets using the code DEALS",
-          "category": "Deals",
-          "price": "",
-          "text": "",
-          "terms": "",
-          "conditions": [],
-          "url": "https://www.ticketmaster.com/twas-the-night-before-by-cirque/artist/2663490?&venueId=17098   ",
-          "dateNote": "",
-          "promotion": true,
           "groupOnly": false,
           "upgrade": false
         }
